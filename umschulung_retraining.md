@@ -446,3 +446,27 @@ Welcome to my learning log! Here, I document my progress, key takeaways, and pra
 - Mathemontag
 - Subnetting
 - E-Technik ( Kondensatoren, Widerstand)
+
+
+## 2026-11-10
+
+- RSA Verschlüsselung
+- VM und darin Keys erstellt
+- Cyphertext
+
+
+## 2026-11-11
+
+- VM eingerichtet das man mit einer Windows VM eine Linux VM mit SSH verbindet
+- Linux befehle kennen gelernt
+
+
+## 2026-11-12
+
+- VM ein zertifikat erstellt
+- Apache2 installiert
+
+
+## 2026-11-13
+
+- Aufgabe VM Besprechung
