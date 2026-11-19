@@ -470,3 +470,21 @@ Welcome to my learning log! Here, I document my progress, key takeaways, and pra
 ## 2026-11-13
 
 - Aufgabe VM Besprechung
+
+
+## 2026-11-16
+
+- Mathemontag
+- Elektrotechnik Mathe
+- Subnetting VLANS
+
+
+## 2026-11-17
+
+- Mathe aufgaben weiter besprochen
+- Script
+
+
+## 2026-11-19
+
+- IPV6 und Subnetting
