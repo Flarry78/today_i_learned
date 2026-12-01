@@ -488,3 +488,48 @@ Welcome to my learning log! Here, I document my progress, key takeaways, and pra
 ## 2026-11-19
 
 - IPV6 und Subnetting
+
+
+## 2026-11-20
+
+- IPV6 und VM benutzt
+
+
+## 2026-11-23
+
+- Probetag für Praktikumstelle
+
+
+## 2026-11-24
+
+- Probetag für Praktikumstelle
+
+
+## 2026-11-25
+
+- RAID System
+
+
+## 2026-11-26
+
+- Vorbereitung auf Prüfung
+
+
+## 2026-11-27
+
+- Prüfung
+
+
+## 2026-11-30
+
+- Lernfeld 4 angefangen
+- Script 1-16
+- Grundlagen dr Informationssicherheit
+- Rechtliche Rahmenbedingungen und Vorgaben zur Bestimmung des Schutzniveaus im eigenen Arbeitsbereich
+
+
+## 2026-12-01
+
+- Script 17-26
+- IT-Sicherheit
+- Grundlagen Schutzbedarfsanalyse planen
