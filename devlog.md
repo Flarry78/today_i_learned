@@ -142,3 +142,8 @@ In this course I learned about performing basic Linux operations, administrative
 
 - watched videos for Active Directory to get a first impression of it
 - watched videos for DICOM, PACS / MIMPS, FHIR / Hl7
+
+
+## 2026-12-02
+
+- Cisco Course "Introduction to Cybersecurity" started

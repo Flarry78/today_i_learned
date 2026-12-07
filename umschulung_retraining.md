@@ -533,3 +533,24 @@ Welcome to my learning log! Here, I document my progress, key takeaways, and pra
 - Script 17-26
 - IT-Sicherheit
 - Grundlagen Schutzbedarfsanalyse planen
+
+
+## 2026-12-02
+
+- Script 26- 37
+
+
+## 2026-12-03
+
+- Netzplan Aufgaben
+- Script 38-57
+
+
+## 2026-12-04
+
+- Script 58-72
+
+
+## 2026-12-7
+
+- Risikoanalyse
